@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design 2 - Restaurant</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #090909;
+    color: white;
+    font-family: Georgia, serif;
+}
+.page {
+    width: 92%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 0;
+}
+header {
+    text-align: center;
+    margin-bottom: 35px;
+    position: relative;
+}
+header h1 {
+    font-size: 52px;
+    margin: 0;
+}
+header p {
+    color: #e88a21;
+    margin: 5px;
+}
+.drinks {
+    display: flex;
+    gap: 18px;
+}
+.drink {
+    flex: 1;
+    height: 380px;
+    border: 1px solid #333;
+    border-radius: 18px;
+    padding: 20px;
+    position: relative;
+    text-align: center;
+}
+.drink:first-child {
+    border-color: #e8801c;
+}
+.badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    border: 1px solid #d87920;
+    border-radius: 20px;
+    padding: 7px 12px;
+    color: #e88a21;
+    font-size: 12px;
+}
+.drink img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.drink h2 {
+    margin: 10px 0 5px;
+}
+.drink p {
+    margin: 0;
+    color: #aaa;
+    font-family: Arial, sans-serif;
+}
+.price {
+    color: #e88a21;
+    font-size: 20px;
+    margin-top: 18px;
+}
+.special {
+    margin-top: 25px;
+    min-height: 280px;
+    border: 1px solid #333;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    gap: 40px;
+    position: relative;
+    overflow: hidden;
+}
+.special img {
+    width: 35%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.special-text { flex: 1; }
+.special-text small {
+    color: #e88a21;
+    letter-spacing: 3px;
+}
+.special-text h2 {
+    font-size: 34px;
+    margin: 10px 0;
+}
+.special-text p {
+    color: #aaa;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+button {
+    background: transparent;
+    color: #e88a21;
+    border: 1px solid #e88a21;
+    border-radius: 25px;
+    padding: 12px 25px;
+}
+footer {
+    margin-top: 20px;
+    border-top: 1px solid #5c351b;
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    color: #999;
+    font-family: Arial, sans-serif;
+}
+@media (max-width: 800px) {
+    .drinks { flex-wrap: wrap; }
+    .drink { min-width: 45%; }
+    .special { flex-direction: column; }
+    .special img { width: 100%; }
+}
+@media (max-width: 500px) {
+    .drink { min-width: 100%; }
+    footer { flex-direction: column; gap: 15px; }
+}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+    <h1>Gunaforycter</h1>
+    <p>──── ◆ ────</p>
+</header>
+
+<section class="drinks">
+
+    <div class="drink">
+        <div class="badge">★ Signature</div>
+        <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=500&q=80" alt="Drink">
+        <h2>Sunset Flame</h2>
+        <p>Tropical & Refreshing</p>
+        <div class="price">$12.94</div>
+    </div>
+
+    <div class="drink">
+        <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=500&q=80" alt="Drink">
+        <h2>Tropic Passion</h2>
+        <p>Fruity & Exotic</p>
+        <div class="price">$11.04</div>
+    </div>
+
+    <div class="drink">
+        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=500&q=80" alt="Drink">
+        <h2>Citrus Dawn</h2>
+        <p>Citrusy & Energizing</p>
+        <div class="price">$10.13</div>
+    </div>
+
+    <div class="drink">
+        <div class="badge">● New</div>
+        <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=500&q=80" alt="Drink">
+        <h2>Berry Breeze</h2>
+        <p>Sweet & Cool</p>
+        <div class="price">$9.48</div>
+    </div>
+
+</section>
+
+<section class="special">
+    <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80" alt="Food">
+
+    <div class="special-text">
+        <small>CHEF'S SPECIAL</small>
+        <h2>Bouliauts for laguancns</h2>
+        <p>Experience our signature culinary creations.</p>
+        <p>
+            Meticulously crafted with premium ingredients to
+            deliver exceptional flavors and an unforgettable
+            dining experience.
+        </p>
+        <button>Explore Menu →</button>
+    </div>
+</section>
+
+<footer>
+    <div>© Gunaforycter 2025</div>
+    <div>Explore　 •　 Food Menu　 •　 Drinks　 •　 Reservations</div>
+    <div>Follow Us　○　○　○</div>
+</footer>
+
+</div>
+</body>
+</html>

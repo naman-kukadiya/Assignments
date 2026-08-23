@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design 3 - Astro</title>
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: #ef6e18;
+    font-family: Arial, sans-serif;
+    color: #171717;
+}
+.page {
+    width: 98%;
+    max-width: 1400px;
+    margin: 10px auto;
+    background: #f8f5ef;
+    border-radius: 20px;
+    overflow: hidden;
+}
+nav {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    border-bottom: 1px solid #ddd;
+}
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+.logo span { color: #e76516; }
+.links {
+    display: flex;
+    gap: 40px;
+    font-size: 13px;
+}
+.icons { font-size: 20px; }
+.product {
+    display: flex;
+    min-height: 600px;
+    padding: 35px;
+    gap: 25px;
+}
+.details {
+    width: 25%;
+}
+.details .new {
+    color: #e76516;
+    font-size: 13px;
+}
+.details h1 {
+    font-size: 55px;
+    line-height: .9;
+    margin: 25px 0;
+}
+.price {
+    font-size: 26px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 25px;
+}
+.description {
+    line-height: 1.6;
+    color: #555;
+    font-size: 13px;
+}
+.jacket {
+    width: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.jacket img {
+    width: 70%;
+    max-height: 550px;
+    object-fit: contain;
+}
+.tag {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    font-size: 12px;
+}
+.options {
+    width: 25%;
+    padding: 30px;
+}
+.options h3 {
+    margin-top: 0;
+}
+.sizes {
+    display: flex;
+    gap: 10px;
+}
+.size {
+    width: 45px;
+    height: 40px;
+    border-radius: 10px;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.size.active {
+    background: #e76516;
+    color: white;
+}
+.colors {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.color {
+    width: 75px;
+    text-align: center;
+    font-size: 11px;
+}
+.color img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.bag {
+    width: 100%;
+    padding: 15px;
+    border: 0;
+    border-radius: 25px;
+    background: #e76516;
+    color: white;
+    font-weight: bold;
+    margin-top: 25px;
+}
+.features {
+    display: flex;
+    gap: 15px;
+    padding: 20px 35px;
+    border-top: 1px solid #ddd;
+}
+.feature {
+    flex: 1;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.feature img {
+    width: 90px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.feature h4 { margin: 0 0 5px; }
+.feature p {
+    margin: 0;
+    font-size: 11px;
+    color: #666;
+    line-height: 1.4;
+}
+
+</style>
+</head>
+<body>
+<div class="page">
+
+<nav>
+    <div class="logo">ASTRO<span>.</span></div>
+
+    <div class="links">
+        <span>PRODUCTS</span>
+        <span>CATEGORY</span>
+        <span>ABOUT US</span>
+        <span>CONTACT</span>
+    </div>
+
+    <div class="icons">⌕　🛒　♙</div>
+</nav>
+
+<section class="product">
+
+    <div class="details">
+        <div class="new">NEW</div>
+        <h1>ASTRO<br>WINTER<br>ARMOR <span style="color:#e76516;">II</span></h1>
+        <div class="price">$560</div>
+
+        <h4>DESCRIPTION</h4>
+        <p class="description">
+            A next-gen cold war jacket. The essence of retro
+            style and the resilience you need for extreme
+            winter conditions. Engineered to provide versatile
+            function for your winter wardrobe.
+        </p>
+
+        <h4>READ MORE　›</h4>
+    </div>
+
+    <div class="jacket">
+        <img src="https://png.pngtree.com/png-clipart/20241221/original/pngtree-puffer-jacket-png-image_18122323.png" alt="Winter jacket">
+        <div class="tag">❄ EXTREME WARMTH   ♢ WIND RESISTANT   ♧ LIGHTWEIGHT</div>
+    </div>
+
+    <div class="options">
+        <h3>SIZE</h3>
+        <div class="sizes">
+            <div class="size">S</div>
+            <div class="size active">M</div>
+            <div class="size">L</div>
+            <div class="size">XL</div>
+        </div>
+
+        <h3 style="margin-top:45px;">COLOR</h3>
+
+        <div class="colors">
+            <div class="color">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=200&q=80">
+                BEIGE
+            </div>
+            <div class="color">
+                <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=200&q=80">
+                RED
+            </div>
+            <div class="color">
+                <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=200&q=80">
+                BLACK
+            </div>
+            <div class="color">
+                <img src="https://images.unsplash.com/photo-1548883354-94bcfe321cbb?auto=format&fit=crop&w=200&q=80">
+                WHITE
+            </div>
+        </div>
+
+        <button class="bag">ADD TO BAG  ♧</button>
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="feature">
+        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=300&q=80">
+        <div>
+            <h4>3X WATER-REPELLENT</h4>
+            <p>The fabric repels rain, snow and moisture.</p>
+        </div>
+    </div>
+
+    <div class="feature">
+        <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=300&q=80">
+        <div>
+            <h4>3D AREAS PUFFERED</h4>
+            <p>Strategically padded zones trap heat.</p>
+        </div>
+    </div>
+
+    <div class="feature">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=80">
+        <div>
+            <h4>INSULATION</h4>
+            <p>Advanced thermal filling locks in warmth.</p>
+        </div>
+    </div>
+
+    <div class="feature">
+        <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=300&q=80">
+        <div>
+            <h4>UTILITY POCKETS</h4>
+            <p>Multi-functional pockets for secure storage.</p>
+        </div>
+    </div>
+
+</section>
+
+</div>
+</body>
+</html>
