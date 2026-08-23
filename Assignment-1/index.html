@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pokemon Cards</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f6ff;
+        }
+
+        /* Main container */
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 20px;
+        }
+
+        /* Header */
+        .header {
+            height: 80px;
+            position: relative;
+        }
+
+        .menu {
+            position: absolute;
+            left: 10px;
+            top: 10px;
+        }
+
+        .logo {
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 35px;
+            font-weight: bold;
+            color: #2364c7;
+        }
+
+        .settings {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+        }
+
+        /* Search area */
+        .search-area {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 30px;
+        }
+
+        .search {
+            width: 250px;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+        }
+
+        .filter {
+            padding: 10px 20px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            background: white;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            gap: 15px;
+        }
+
+        .card {
+            width: 25%;
+            height: 330px;
+
+            background: #f8fff8;
+            border: 1px solid #ddd;
+            border-radius: 15px;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+        /* Heart */
+        .heart {
+            position: absolute;
+            right: 12px;
+            top: 12px;
+
+            font-size: 20px;
+        }
+
+        /* Pokemon image */
+        .pokemon-image {
+            width: 150px;
+            height: 170px;
+
+            object-fit: contain;
+
+            display: block;
+            margin: 30px auto 0;
+        }
+
+        /* Pokemon information */
+        .info {
+            position: absolute;
+            bottom: 15px;
+            left: 15px;
+        }
+
+        .number {
+            color: #888;
+            font-size: 12px;
+        }
+
+        .name {
+            font-size: 18px;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+
+        .type {
+            display: inline-block;
+            padding: 5px 10px;
+
+            background: #dff5df;
+            border-radius: 10px;
+
+            font-size: 11px;
+        }
+
+        /* Arrow */
+        .arrow {
+            position: absolute;
+            right: 10px;
+            bottom: 12px;
+
+            width: 30px;
+            height: 30px;
+
+            border-radius: 50%;
+            border: none;
+
+            background: white;
+            box-shadow: 0 2px 8px #ccc;
+
+            cursor: pointer;
+        }
+
+        /* Bottom section */
+        .bottom {
+            margin-top: 30px;
+            padding: 20px;
+
+            display: flex;
+            justify-content: space-around;
+
+            background: #f7f8ff;
+            border-radius: 15px;
+        }
+
+        .bottom-item {
+            text-align: center;
+        }
+
+        .bottom-item h4 {
+            margin: 5px;
+        }
+
+        .bottom-item p {
+            margin: 0;
+            font-size: 12px;
+            color: #777;
+        }
+
+        /* Small screen */
+        @media (max-width: 800px) {
+
+            .cards {
+                flex-wrap: wrap;
+            }
+
+            .card {
+                width: 48%;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+
+            <div class="menu">☰</div>
+
+            <div class="logo">
+                Pokémon
+            </div>
+
+            <div class="settings">☼</div>
+
+        </div>
+
+
+        <!-- Search -->
+        <div class="search-area">
+
+            <input
+                class="search"
+                type="text"
+                placeholder="Search for a Pokémon..."
+            >
+
+            <button class="filter">
+                Filter by types
+            </button>
+
+        </div>
+
+
+        <!-- Pokemon Cards -->
+        <div class="cards">
+
+            <!-- Card 1 -->
+            <div class="card">
+
+                <div class="heart">♡</div>
+
+                <img
+                    class="pokemon-image"
+                    src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png"
+                    alt="Meowscarada"
+                >
+
+                <div class="info">
+
+                    <div class="number">#0908</div>
+
+                    <div class="name">
+                        Meowscarada
+                    </div>
+
+                    <span class="type">
+                        GRASS
+                    </span>
+
+                </div>
+
+                <button class="arrow">→</button>
+
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="card">
+
+                <div class="heart">♡</div>
+
+                <img
+                    class="pokemon-image"
+                    src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/624.png"
+                    alt="Pawniard"
+                >
+
+                <div class="info">
+
+                    <div class="number">#0624</div>
+
+                    <div class="name">
+                        Pawniard
+                    </div>
+
+                    <span class="type">
+                        DARK / STEEL
+                    </span>
+
+                </div>
+
+                <button class="arrow">→</button>
+
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="card">
+
+                <div class="heart">♡</div>
+
+                <img
+                    class="pokemon-image"
+                    src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png"
+                    alt="Houndoom"
+                >
+
+                <div class="info">
+
+                    <div class="number">#0229</div>
+
+                    <div class="name">
+                        Houndoom
+                    </div>
+
+                    <span class="type">
+                        DARK / FIRE
+                    </span>
+
+                </div>
+
+                <button class="arrow">→</button>
+
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="card">
+
+                <div class="heart">♡</div>
+
+                <img
+                    class="pokemon-image"
+                    src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/686.png"
+                    alt="Inkay"
+                >
+
+                <div class="info">
+
+                    <div class="number">#0686</div>
+
+                    <div class="name">
+                        Inkay
+                    </div>
+
+                    <span class="type">
+                        DARK / PSYCHIC
+                    </span>
+
+                </div>
+
+                <button class="arrow">→</button>
+
+            </div>
+
+        </div>
+
+
+        <!-- Bottom -->
+        <div class="bottom">
+
+            <div class="bottom-item">
+                <h4>Explore</h4>
+                <p>Discover all your favorite Pokémon</p>
+            </div>
+
+            <div class="bottom-item">
+                <h4>Filter</h4>
+                <p>Find Pokémon by types</p>
+            </div>
+
+            <div class="bottom-item">
+                <h4>Collection</h4>
+                <p>Save and manage your collection</p>
+            </div>
+
+            <div class="bottom-item">
+                <h4>Stats</h4>
+                <p>View stats and learn about Pokémon</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
