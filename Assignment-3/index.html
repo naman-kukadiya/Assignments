@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Assignment</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #eeeeee;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            width: 90%;
+            max-width: 700px;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+        }
+        h1 { margin-bottom: 10px; }
+        p { color: #666; }
+        .links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+            background: #222;
+            padding: 14px 22px;
+            border-radius: 8px;
+        }
+        a:hover { background: #555; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Flexbox & Position Assignment</h1>
+        <p>Choose any one of the three designs.</p>
+
+        <div class="links">
+            <a href="design1.html">Design 1</a>
+            <a href="design2.html">Design 2</a>
+            <a href="design3.html">Design 3</a>
+        </div>
+    </div>
+</body>
+</html>

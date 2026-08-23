@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Squid Game</title>
+    <script src="https://kit.fontawesome.com/390f6d95c2.js" crossorigin="anonymous"></script>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        background: #1a0a14;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        justify-content: space-between;
+      }
+
+      /* NAV - flex */
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 60px;
+      }
+      nav ul {
+        display: flex;
+        gap: 32px;
+        list-style: none;
+      }
+      nav a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 14px;
+      }
+
+      /* HERO - flex + absolute socials */
+      .hero {
+        display: flex;
+        align-items: center;
+        padding: 40px 60px;
+        position: relative;
+      }
+      .hero-left {
+        flex: 1;
+      }
+      .hero-left h1 {
+        font-size: 64px;
+        letter-spacing: 4px;
+        line-height: 1.1;
+        margin-bottom: 16px;
+      }
+      .hero-left p {
+        color: #aaa;
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+      .btns {
+        display: flex;
+        gap: 16px;
+        margin-top: 24px;
+      }
+      button {
+        padding: 12px 28px;
+        border-radius: 8px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      .btn-play {
+        background: #e91e63;
+        border: none;
+        color: #fff;
+      }
+      .btn-trailer {
+        background: transparent;
+        border: 1px solid #555;
+        color: #fff;
+      }
+
+      .scroll {
+        position: absolute;
+        left: 50%;
+        top: 20%;
+        writing-mode: vertical-rl;
+        font-size: 12px;
+        color: #777;
+      }
+      .socials {
+        position: absolute;
+        right: 60px;
+        top: 30%;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .hero-right {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+      }
+
+      .cards {
+        display: flex;
+        gap: 20px;
+        padding: 0 60px 60px;
+        margin-top: -40px;
+        position: relative;
+        z-index: 10;
+      }
+      .card {
+        flex: 1;
+        height: 180px;
+        background: #2a0f1a;
+        border-radius: 16px;
+        position: relative;
+      }
+      .card .play {
+        position: absolute;
+        bottom: 16px;
+        right: 16px;
+        width: 36px;
+        height: 36px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 12px;
+      }
+    </style>
+    <base target="_blank" />
+  </head>
+  <body>
+    <nav>
+      <b>SQUID GAME</b>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Watch now</a></li>
+        <li><a href="#">Actors</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <i class="fa-solid fa-bars"></i>
+    </nav>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1>SQUID<br />GAME</h1>
+        <p>Action / Thriller / Drama Series directed by Dong-hyuk Hwang</p>
+        <p>Season 1: 9 Episodes</p>
+        <div class="btns">
+          <button class="btn-play">▶ Play Now</button>
+          <button class="btn-trailer">▶ Watch Trailer</button>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="cards"> 
+      <div class="card"><span class="play">▶</span></div>
+      <div class="card"><span class="play">▶</span></div>
+      <div class="card"><span class="play">▶</span></div>
+    </section>
+  </body>
+</html>
